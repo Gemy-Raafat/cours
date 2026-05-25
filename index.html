@@ -1,0 +1,980 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>المهندس جمال | كورسات البرمجة و IT</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- ============ NAVBAR ============ -->
+    <nav class="navbar" id="navbar">
+      <div class="container nav-container">
+        <a href="#" class="logo">
+          <i class="fas fa-code"></i>
+          <span>م. جمال</span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="active">الرئيسية</a></li>
+          <li><a href="#about">من أنا</a></li>
+          <li><a href="#skills">المهارات</a></li>
+          <li><a href="#features">مميزات الكورسات</a></li>
+          <li><a href="#problems">حلول المشاكل</a></li>
+          <li><a href="#gallery">معرض الصور</a></li>
+          <li><a href="#contact">تواصل معنا</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero" id="home">
+      <div class="hero-particles" id="particles"></div>
+      <div class="container hero-container">
+        <div class="hero-text">
+          <p class="hero-greeting" data-aos="fade-right">👋 أهلاً بيك، أنا</p>
+          <h1 class="hero-name" data-aos="fade-right">
+            المهندس <span class="highlight">جمال</span>
+          </h1>
+          <div class="typing-wrapper" data-aos="fade-right">
+            <span class="typing-text" id="typingText"></span>
+            <span class="cursor">|</span>
+          </div>
+          <p class="hero-description" data-aos="fade-right">
+            مطور ومدرب محترف في مجالات البرمجة والشبكات وعلوم الحاسب. بساعدك
+            تبدأ رحلتك في عالم التكنولوجيا من الصفر لحد الاحتراف! 🚀
+          </p>
+          <div class="hero-buttons" data-aos="fade-up">
+            <a href="#features" class="btn btn-primary">
+              <i class="fas fa-graduation-cap"></i>
+              اكتشف الكورسات
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <i class="fas fa-paper-plane"></i>
+              تواصل معايا
+            </a>
+          </div>
+          <div class="hero-stats" data-aos="fade-up">
+            <div class="stat-item">
+              <span class="stat-number" data-target="500">0</span>+
+              <span class="stat-label">طالب</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="50">0</span>+
+              <span class="stat-label">كورس</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="5">0</span>+
+              <span class="stat-label">سنين خبرة</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-image" data-aos="fade-left">
+          <div class="image-wrapper">
+            <div class="image-border"></div>
+            <img
+              src="images/profile.jpeg"
+              alt="المهندس جمال"
+              class="profile-img"
+            />
+            <div class="floating-badge badge-1">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <div class="floating-badge badge-2">
+              <i class="fas fa-network-wired"></i>
+            </div>
+            <div class="floating-badge badge-3">
+              <i class="fas fa-brain"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <a href="#about">
+          <div class="mouse">
+            <div class="wheel"></div>
+          </div>
+          <p>اسكرول لتحت</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">تعرف عليّ</span>
+          <h2 class="section-title">
+            من هو المهندس <span class="highlight">جمال</span>؟
+          </h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="about-content">
+          <div class="about-image" data-aos="fade-right">
+            <div class="about-img-wrapper">
+              <img src="images/profile.jpeg" alt="المهندس جمال" />
+              <div class="experience-badge">
+                <span class="exp-number">+5</span>
+                <span class="exp-text">سنين خبرة</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-text" data-aos="fade-left">
+            <h3>مرحباً! أنا جمال 👋</h3>
+            <p>
+              مهندس ومطور متخصص في مجالات متعددة في عالم التكنولوجيا. شغفي هو
+              تبسيط المعلومات المعقدة وتوصيلها للطلاب بأسهل طريقة ممكنة. أؤمن إن
+              كل شخص يقدر يتعلم البرمجة والتكنولوجيا لو لقى المدرب الصح! 💡
+            </p>
+            <p>
+              خبرتي تمتد في مجالات IT، الشبكات، تطوير الواجهات الأمامية، وعلوم
+              الحاسب. بقدم كورسات عملية بأسلوب سهل ومبسط يناسب المبتدئين
+              والمتقدمين على حد سواء.
+            </p>
+            <div class="about-info-grid">
+              <div class="info-item">
+                <i class="fas fa-user"></i>
+                <span><strong>الاسم:</strong> م. جمال</span>
+              </div>
+              <div class="info-item">
+                <i class="fas fa-briefcase"></i>
+                <span><strong>المجال:</strong> IT & Programming</span>
+              </div>
+              <div class="info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span><strong>الموقع:</strong> مصر</span>
+              </div>
+              <div class="info-item">
+                <i class="fas fa-certificate"></i>
+                <span><strong>الحالة:</strong> متاح للتدريب</span>
+              </div>
+            </div>
+            <a href="#contact" class="btn btn-primary">
+              <i class="fas fa-download"></i>
+              تواصل معايا
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS SECTION ============ -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">خبراتي</span>
+          <h2 class="section-title">
+            المهارات و<span class="highlight">التخصصات</span>
+          </h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="skills-grid">
+          <!-- IT Skill -->
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="skill-icon it-icon">
+              <i class="fas fa-server"></i>
+            </div>
+            <div class="skill-image">
+              <img
+                src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400&h=250&fit=crop"
+                alt="IT"
+              />
+            </div>
+            <h3>تكنولوجيا المعلومات IT</h3>
+            <p>
+              متخصص في إدارة أنظمة المعلومات وحلول التكنولوجيا المتكاملة. بعلمك
+              إزاي تفهم البنية التحتية لأي شركة تكنولوجية وإزاي تدير السيرفرات
+              والأنظمة باحترافية كاملة.
+            </p>
+            <div class="skill-tags">
+              <span>System Admin</span>
+              <span>Troubleshooting</span>
+              <span>Hardware</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" data-progress="90"></div>
+            </div>
+          </div>
+
+          <!-- Network Skill -->
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="skill-icon network-icon">
+              <i class="fas fa-network-wired"></i>
+            </div>
+            <div class="skill-image">
+              <img
+                src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=400&h=250&fit=crop"
+                alt="Network"
+              />
+            </div>
+            <h3>الشبكات Network</h3>
+            <p>
+              خبرة واسعة في تصميم وإدارة الشبكات من الصفر. هتتعلم معايا كل حاجة
+              عن الراوترات والسويتشات والبروتوكولات وإزاي تبني شبكة آمنة ومستقرة
+              لأي مؤسسة.
+            </p>
+            <div class="skill-tags">
+              <span>CCNA</span>
+              <span>TCP/IP</span>
+              <span>Security</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" data-progress="85"></div>
+            </div>
+          </div>
+
+          <!-- Frontend Skill -->
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="skill-icon frontend-icon">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <div class="skill-image">
+              <img
+                src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=400&h=250&fit=crop"
+                alt="Frontend"
+              />
+            </div>
+            <h3>تطوير الواجهات Frontend</h3>
+            <p>
+              متخصص في بناء مواقع ويب احترافية وتفاعلية باستخدام أحدث التقنيات.
+              هتتعلم HTML, CSS, JavaScript وأطر العمل الحديثة وتبني مشاريع
+              حقيقية من الصفر.
+            </p>
+            <div class="skill-tags">
+              <span>HTML/CSS</span>
+              <span>JavaScript</span>
+              <span>React</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" data-progress="95"></div>
+            </div>
+          </div>
+
+          <!-- Computer Science Skill -->
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="400">
+            <div class="skill-icon cs-icon">
+              <i class="fas fa-brain"></i>
+            </div>
+            <div class="skill-image">
+              <img
+                src="https://images.unsplash.com/photo-1515879218367-8466d910auj7?w=400&h=250&fit=crop"
+                alt="Computer Science"
+              />
+            </div>
+            <h3>علوم الحاسب Computer Science</h3>
+            <p>
+              أساسيات علوم الحاسب هي الأساس لأي مبرمج محترف. هتتعلم معايا
+              الخوارزميات وهياكل البيانات وأنظمة التشغيل وقواعد البيانات بشكل
+              عملي ومبسط.
+            </p>
+            <div class="skill-tags">
+              <span>Algorithms</span>
+              <span>Data Structures</span>
+              <span>OOP</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" data-progress="88"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES SECTION ============ -->
+    <section class="features section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">ليه تختارني؟</span>
+          <h2 class="section-title">
+            مميزات <span class="highlight">الكورسات</span>
+          </h2>
+          <div class="title-underline"></div>
+          <p class="section-subtitle">
+            كورساتي مصممة عشان توصلك المعلومة بأبسط طريقة وتخليك جاهز لسوق العمل
+          </p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card" data-aos="zoom-in" data-aos-delay="100">
+            <div class="feature-icon">
+              <i class="fas fa-chalkboard-teacher"></i>
+            </div>
+            <h3>شرح مبسط وعملي</h3>
+            <p>
+              كل المفاهيم المعقدة بشرحها بأسلوب سهل ومبسط مع أمثلة عملية من
+              الواقع عشان تفهم صح.
+            </p>
+          </div>
+          <div class="feature-card" data-aos="zoom-in" data-aos-delay="200">
+            <div class="feature-icon">
+              <i class="fas fa-project-diagram"></i>
+            </div>
+            <h3>مشاريع حقيقية</h3>
+            <p>
+              هتشتغل على مشاريع حقيقية تقدر تضيفها في الـ Portfolio بتاعك
+              وتعرضها في مقابلات العمل.
+            </p>
+          </div>
+          <div class="feature-card" data-aos="zoom-in" data-aos-delay="300">
+            <div class="feature-icon">
+              <i class="fas fa-headset"></i>
+            </div>
+            <h3>دعم فني مستمر</h3>
+            <p>
+              متاح معاك طول الوقت لحل أي مشكلة تقابلك. سواء في الكورس أو في
+              شغلك، أنا موجود.
+            </p>
+          </div>
+          <div class="feature-card" data-aos="zoom-in" data-aos-delay="400">
+            <div class="feature-icon">
+              <i class="fas fa-certificate"></i>
+            </div>
+            <h3>شهادة إتمام</h3>
+            <p>
+              بعد ما تخلص الكورس هتاخد شهادة إتمام معتمدة تقدر تضيفها في الـ CV
+              بتاعك.
+            </p>
+          </div>
+          <div class="feature-card" data-aos="zoom-in" data-aos-delay="500">
+            <div class="feature-icon">
+              <i class="fas fa-infinity"></i>
+            </div>
+            <h3>وصول مدى الحياة</h3>
+            <p>
+              لما تشترك في أي كورس، الوصول ليه بيكون مدى الحياة. ارجعله في أي
+              وقت تحب.
+            </p>
+          </div>
+          <div class="feature-card" data-aos="zoom-in" data-aos-delay="600">
+            <div class="feature-icon">
+              <i class="fas fa-users"></i>
+            </div>
+            <h3>مجتمع طلابي</h3>
+            <p>
+              هتنضم لمجتمع من المتعلمين والمطورين تقدر تتبادل معاهم الخبرات
+              وتتعلم منهم.
+            </p>
+          </div>
+          <div class="feature-card" data-aos="zoom-in" data-aos-delay="700">
+            <div class="feature-icon">
+              <i class="fas fa-sync-alt"></i>
+            </div>
+            <h3>تحديثات مستمرة</h3>
+            <p>
+              الكورسات بتتحدث باستمرار عشان تكون دايماً مواكب لآخر التطورات في
+              المجال.
+            </p>
+          </div>
+          <div class="feature-card" data-aos="zoom-in" data-aos-delay="800">
+            <div class="feature-icon">
+              <i class="fas fa-dollar-sign"></i>
+            </div>
+            <h3>أسعار مناسبة</h3>
+            <p>
+              كورسات بجودة عالية وأسعار في متناول الجميع. هدفي إن المعلومة توصل
+              لكل الناس.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROBLEMS SECTION ============ -->
+    <section class="problems section" id="problems">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">المشاكل والحلول</span>
+          <h2 class="section-title">
+            مشاكل الطلاب <span class="highlight">وحلولها</span>
+          </h2>
+          <div class="title-underline"></div>
+          <p class="section-subtitle">
+            أكتر المشاكل اللي بتقابل الطلاب وإزاي بنحلها في الكورسات
+          </p>
+        </div>
+        <div class="problems-container">
+          <!-- Problem 1 -->
+          <div class="problem-card" data-aos="fade-up">
+            <div class="problem-header">
+              <div class="problem-icon problem">
+                <i class="fas fa-exclamation-triangle"></i>
+              </div>
+              <h3>مش عارف أبدأ منين! 😰</h3>
+            </div>
+            <p class="problem-desc">
+              كتير من الطلاب بيكونوا تايهين ومش عارفين يبدأوا من أنهي لغة أو
+              أنهي مجال، وده بيسبب إحباط كبير.
+            </p>
+            <div class="solution">
+              <div class="solution-header">
+                <div class="problem-icon solution-icon">
+                  <i class="fas fa-check-circle"></i>
+                </div>
+                <h4>الحل في الكورس ✅</h4>
+              </div>
+              <p>
+                بنبدأ معاك من الصفر تماماً بخارطة طريق واضحة ومرتبة. هتعرف
+                بالظبط إيه اللي محتاج تتعلمه وبأي ترتيب.
+              </p>
+            </div>
+          </div>
+
+          <!-- Problem 2 -->
+          <div class="problem-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="problem-header">
+              <div class="problem-icon problem">
+                <i class="fas fa-exclamation-triangle"></i>
+              </div>
+              <h3>الشرح صعب ومعقد! 😤</h3>
+            </div>
+            <p class="problem-desc">
+              المحتوى الموجود أونلاين أغلبه بالإنجليزي أو الشرح فيه صعب ومش
+              بيوصل المعلومة بشكل بسيط.
+            </p>
+            <div class="solution">
+              <div class="solution-header">
+                <div class="problem-icon solution-icon">
+                  <i class="fas fa-check-circle"></i>
+                </div>
+                <h4>الحل في الكورس ✅</h4>
+              </div>
+              <p>
+                كل الشرح بالعربي وبأسلوب مبسط جداً مع أمثلة من الحياة الواقعية
+                عشان تفهم المفاهيم بسهولة.
+              </p>
+            </div>
+          </div>
+
+          <!-- Problem 3 -->
+          <div class="problem-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="problem-header">
+              <div class="problem-icon problem">
+                <i class="fas fa-exclamation-triangle"></i>
+              </div>
+              <h3>مفيش تطبيق عملي! 💻</h3>
+            </div>
+            <p class="problem-desc">
+              كتير من الكورسات بتكون نظري بس ومفيش تطبيق عملي والطالب بيخلص
+              الكورس ومش عارف يشتغل.
+            </p>
+            <div class="solution">
+              <div class="solution-header">
+                <div class="problem-icon solution-icon">
+                  <i class="fas fa-check-circle"></i>
+                </div>
+                <h4>الحل في الكورس ✅</h4>
+              </div>
+              <p>
+                كل درس فيه تطبيق عملي ومشاريع حقيقية. هتكتب كود من أول يوم
+                وهتبني مشاريع كاملة تضيفها في شغلك.
+              </p>
+            </div>
+          </div>
+
+          <!-- Problem 4 -->
+          <div class="problem-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="problem-header">
+              <div class="problem-icon problem">
+                <i class="fas fa-exclamation-triangle"></i>
+              </div>
+              <h3>بنسى اللي اتعلمته! 🧠</h3>
+            </div>
+            <p class="problem-desc">
+              الطالب بيتعلم حاجة وبعد فترة بينساها لأن مفيش مراجعة أو تمارين
+              تثبت المعلومة.
+            </p>
+            <div class="solution">
+              <div class="solution-header">
+                <div class="problem-icon solution-icon">
+                  <i class="fas fa-check-circle"></i>
+                </div>
+                <h4>الحل في الكورس ✅</h4>
+              </div>
+              <p>
+                كل وحدة فيها تمارين وكويزات ومراجعة شاملة. كمان فيه مشاريع
+                تطبيقية تخلي المعلومة تثبت في دماغك للأبد.
+              </p>
+            </div>
+          </div>
+
+          <!-- Problem 5 -->
+          <div class="problem-card" data-aos="fade-up" data-aos-delay="400">
+            <div class="problem-header">
+              <div class="problem-icon problem">
+                <i class="fas fa-exclamation-triangle"></i>
+              </div>
+              <h3>محدش بيساعدني! 😔</h3>
+            </div>
+            <p class="problem-desc">
+              لما بتقابل مشكلة في الكود مش بتلاقي حد يساعدك وبتقعد أيام مش عارف
+              تحل المشكلة.
+            </p>
+            <div class="solution">
+              <div class="solution-header">
+                <div class="problem-icon solution-icon">
+                  <i class="fas fa-check-circle"></i>
+                </div>
+                <h4>الحل في الكورس ✅</h4>
+              </div>
+              <p>
+                فيه جروب دعم فني خاص بكل كورس وأنا شخصياً متاح أساعدك في أي
+                مشكلة تقابلك. مش هتكون لوحدك أبداً!
+              </p>
+            </div>
+          </div>
+
+          <!-- Problem 6 -->
+          <div class="problem-card" data-aos="fade-up" data-aos-delay="500">
+            <div class="problem-header">
+              <div class="problem-icon problem">
+                <i class="fas fa-exclamation-triangle"></i>
+              </div>
+              <h3>مش لاقي شغل! 💼</h3>
+            </div>
+            <p class="problem-desc">
+              ناس كتير بتتعلم بس مش بتعرف تلاقي شغل أو تعرف إزاي تقدم على وظائف
+              في المجال.
+            </p>
+            <div class="solution">
+              <div class="solution-header">
+                <div class="problem-icon solution-icon">
+                  <i class="fas fa-check-circle"></i>
+                </div>
+                <h4>الحل في الكورس ✅</h4>
+              </div>
+              <p>
+                بنساعدك تبني Portfolio احترافي وCV قوي ونجهزك لمقابلات العمل.
+                كمان بنشارك فرص عمل حقيقية مع الطلاب.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY SECTION (Kids Learning) ============ -->
+    <section class="gallery section" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">معرض الصور</span>
+          <h2 class="section-title">
+            التعلم <span class="highlight">متعة</span> 🎨
+          </h2>
+          <div class="title-underline"></div>
+          <p class="section-subtitle">
+            التعليم مش بس للكبار! حتى الأطفال يقدروا يتعلموا البرمجة
+            والتكنولوجيا
+          </p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+            <img
+              src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&h=300&fit=crop"
+              alt="طفل يتعلم البرمجة"
+            />
+            <div class="gallery-overlay">
+              <h4>أطفال يتعلمون البرمجة</h4>
+              <p>البرمجة للجميع بدون استثناء 💻</p>
+            </div>
+          </div>
+          <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+            <img
+              src="https://images.unsplash.com/photo-1588072432836-e10032774350?w=400&h=300&fit=crop"
+              alt="تعلم تفاعلي"
+            />
+            <div class="gallery-overlay">
+              <h4>التعلم التفاعلي</h4>
+              <p>طرق تعليم حديثة ومبتكرة 🎯</p>
+            </div>
+          </div>
+          <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+            <img
+              src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=400&h=300&fit=crop"
+              alt="فصل دراسي"
+            />
+            <div class="gallery-overlay">
+              <h4>بيئة تعليمية محفزة</h4>
+              <p>التعلم في جو ممتع ومشجع 🌟</p>
+            </div>
+          </div>
+          <div class="gallery-item" data-aos="fade-up" data-aos-delay="400">
+            <img
+              src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=400&h=300&fit=crop"
+              alt="طفل على الكمبيوتر"
+            />
+            <div class="gallery-overlay">
+              <h4>مستقبل مشرق</h4>
+              <p>جيل جديد من المبرمجين 🚀</p>
+            </div>
+          </div>
+          <div class="gallery-item" data-aos="fade-up" data-aos-delay="500">
+            <img
+              src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=400&h=300&fit=crop"
+              alt="كتب برمجة"
+            />
+            <div class="gallery-overlay">
+              <h4>موارد تعليمية</h4>
+              <p>مصادر تعلم متنوعة ومتكاملة 📚</p>
+            </div>
+          </div>
+          <div class="gallery-item" data-aos="fade-up" data-aos-delay="600">
+            <img
+              src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=300&fit=crop"
+              alt="تعلم أونلاين"
+            />
+            <div class="gallery-overlay">
+              <h4>تعلم أونلاين</h4>
+              <p>اتعلم من أي مكان في العالم 🌍</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS SECTION ============ -->
+    <section class="testimonials section" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">آراء الطلاب</span>
+          <h2 class="section-title">
+            ماذا يقول <span class="highlight">طلابنا</span>؟
+          </h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="testimonials-slider">
+          <div class="testimonial-card active" data-aos="fade-up">
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "المهندس جمال من أفضل المدربين اللي قابلتهم. أسلوبه بسيط والمعلومة
+              بتوصل بسهولة. الكورس غير مساري المهني تماماً!" ⭐
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">أ</div>
+              <div>
+                <h4>أحمد محمد</h4>
+                <span>Frontend Developer</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "كنت تايهة ومش عارفة أبدأ منين، بس بعد كورس المهندس جمال بقيت
+              فاهمة كل حاجة وعرفت أشتغل فريلانسر!" 🎉
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">س</div>
+              <div>
+                <h4>سارة علي</h4>
+                <span>Freelancer</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "كورس الشبكات كان ممتاز جداً. المهندس جمال شرح كل حاجة بالتفصيل
+              وساعدني أجيب شهادة CCNA!" 🏆
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">م</div>
+              <div>
+                <h4>محمد حسن</h4>
+                <span>Network Engineer</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-dots">
+          <span class="dot active" data-index="0"></span>
+          <span class="dot" data-index="1"></span>
+          <span class="dot" data-index="2"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <!-- ============ CONTACT SECTION ============ -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">تواصل معايا</span>
+          <h2 class="section-title">
+            ابدأ <span class="highlight">رحلتك</span> دلوقتي!
+          </h2>
+          <div class="title-underline"></div>
+          <p class="section-subtitle">
+            ابعتلي رسالة على الواتساب وهرد عليك في أسرع وقت 💬
+          </p>
+        </div>
+        <div class="contact-content">
+          <div class="contact-info" data-aos="fade-right">
+            <h3>خلينا نتكلم على واتساب! 🤝</h3>
+            <p>
+              لو عندك أي سؤال أو عايز تعرف أكتر عن الكورسات، ابعتلي رسالة على
+              الواتساب وهرد عليك في أسرع وقت.
+            </p>
+
+            <div class="whatsapp-direct" onclick="openWhatsApp()">
+              <div class="whatsapp-icon-big">
+                <i class="fab fa-whatsapp"></i>
+              </div>
+              <div>
+                <h4>اضغط هنا للتواصل المباشر</h4>
+                <p dir="ltr">+20 102 278 0435</p>
+              </div>
+              <i class="fas fa-arrow-left whatsapp-arrow"></i>
+            </div>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon whatsapp-bg">
+                  <i class="fab fa-whatsapp"></i>
+                </div>
+                <div>
+                  <h4>واتساب</h4>
+                  <p dir="ltr">+20 102 278 0435</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div>
+                  <h4>العنوان</h4>
+                  <p>مصر</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <div>
+                  <h4>متاح من</h4>
+                  <p>9 الصبح - 11 بالليل</p>
+                </div>
+              </div>
+            </div>
+            <div class="social-links">
+              <a href="#" class="social-link"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-link"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+              <a
+                href="https://wa.me/201022780435"
+                target="_blank"
+                class="social-link whatsapp-social"
+                ><i class="fab fa-whatsapp"></i
+              ></a>
+            </div>
+          </div>
+          <form class="contact-form" id="contactForm" data-aos="fade-left">
+            <div class="form-header-whatsapp">
+              <div class="form-whatsapp-icon">
+                <i class="fab fa-whatsapp"></i>
+              </div>
+              <div>
+                <h3>ابعت رسالتك على واتساب</h3>
+                <p>املا البيانات دي وهيتم فتح الواتساب تلقائي</p>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="name">
+                <i class="fas fa-user"></i>
+                اسمك الكريم
+              </label>
+              <div class="input-wrapper">
+                <input
+                  type="text"
+                  id="name"
+                  placeholder="مثال: أحمد محمد"
+                  required
+                />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="phone">
+                <i class="fas fa-phone"></i>
+                رقم موبايلك
+              </label>
+              <div class="input-wrapper">
+                <input
+                  type="tel"
+                  id="phone"
+                  placeholder="مثال: 01xxxxxxxxx"
+                  required
+                  dir="ltr"
+                  style="text-align: right"
+                />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">
+                <i class="fas fa-tag"></i>
+                الموضوع
+              </label>
+              <div class="input-wrapper">
+                <select id="subject" required>
+                  <option value="">اختر الموضوع</option>
+                  <option value="استفسار عن كورس IT">
+                    🖥️ استفسار عن كورس IT
+                  </option>
+                  <option value="استفسار عن كورس الشبكات">
+                    🌐 استفسار عن كورس الشبكات
+                  </option>
+                  <option value="استفسار عن كورس Frontend">
+                    🎨 استفسار عن كورس Frontend
+                  </option>
+                  <option value="استفسار عن كورس علوم الحاسب">
+                    🧠 استفسار عن كورس علوم الحاسب
+                  </option>
+                  <option value="استفسار عام">📌 استفسار عام</option>
+                  <option value="حجز كورس">📝 حجز كورس</option>
+                  <option value="مشكلة تقنية">🔧 مشكلة تقنية</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">
+                <i class="fas fa-comment-dots"></i>
+                رسالتك
+              </label>
+              <div class="input-wrapper textarea-wrapper">
+                <textarea
+                  id="message"
+                  rows="4"
+                  placeholder="اكتب رسالتك هنا بالتفصيل..."
+                  required
+                ></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-whatsapp btn-submit">
+              <i class="fab fa-whatsapp"></i>
+              ابعت على واتساب
+              <span class="btn-shine"></span>
+            </button>
+            <p class="form-note">
+              <i class="fas fa-shield-alt"></i>
+              بياناتك آمنة ومش هتتشارك مع أي حد
+            </p>
+          </form>
+        </div>
+      </div>
+
+      <!-- WhatsApp Floating Button -->
+      <a
+        href="https://wa.me/201022780435?text=السلام عليكم يا مهندس جمال، عايز أستفسر عن الكورسات"
+        target="_blank"
+        class="whatsapp-float"
+        id="whatsappFloat"
+        title="تواصل معانا على واتساب"
+      >
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">محتاج مساعدة؟ 💬</span>
+        <span class="whatsapp-pulse"></span>
+      </a>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>
+              <i class="fas fa-code"></i>
+              م. جمال
+            </h3>
+            <p>
+              مدرب ومطور محترف في مجالات البرمجة والشبكات وعلوم الحاسب. هدفي إن
+              المعلومة توصل للجميع.
+            </p>
+          </div>
+          <div class="footer-section">
+            <h4>روابط سريعة</h4>
+            <ul>
+              <li><a href="#home">الرئيسية</a></li>
+              <li><a href="#about">من أنا</a></li>
+              <li><a href="#skills">المهارات</a></li>
+              <li><a href="#features">مميزات الكورسات</a></li>
+              <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>الكورسات</h4>
+            <ul>
+              <li><a href="#">كورس IT</a></li>
+              <li><a href="#">كورس الشبكات</a></li>
+              <li><a href="#">كورس Frontend</a></li>
+              <li><a href="#">كورس علوم الحاسب</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>تابعني</h4>
+            <div class="footer-social">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 المهندس جمال - جميع الحقوق محفوظة ❤️</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Success Message Modal -->
+    <div class="modal" id="successModal">
+      <div class="modal-content">
+        <div class="modal-icon">
+          <i class="fas fa-check-circle"></i>
+        </div>
+        <h3>تم الإرسال بنجاح! 🎉</h3>
+        <p>شكراً لتواصلك معانا، هنرد عليك في أقرب وقت.</p>
+        <button class="btn btn-primary" onclick="closeModal()">تمام</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
